@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Map Your Mind (Keys version, parked) · Aeongenics</title>
+<title>Map Your Mind (Keys version, parked) · Erez Aeon Batat</title>
 <meta name="description" content="Do you see pictures in your mind? Hear an inner voice? Twenty quick questions, about five minutes, and your place on the map of minds.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Aeongenics">
-<meta property="og:title" content="Map Your Mind · Aeongenics">
+<meta property="og:site_name" content="Erez Aeon Batat">
+<meta property="og:title" content="Map Your Mind · Erez Aeon Batat">
 <meta property="og:description" content="Do you see pictures in your mind? Hear an inner voice? Twenty quick questions, about five minutes, and your place on the map of minds.">
-<meta property="og:url" content="https://aeongenics.com/map-your-mind.html">
-<meta property="og:image" content="https://aeongenics.com/og-image.png">
+<meta property="og:url" content="https://batat.com/map-your-mind.html">
+<meta property="og:image" content="https://batat.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Map Your Mind · Aeongenics">
+<meta name="twitter:title" content="Map Your Mind · Erez Aeon Batat">
 <meta name="twitter:description" content="Do you see pictures in your mind? Hear an inner voice? Twenty quick questions, about five minutes, and your place on the map of minds.">
-<meta name="twitter:image" content="https://aeongenics.com/og-image.png">
+<meta name="twitter:image" content="https://batat.com/og-image.png">
 
 <meta name="description" content="A five-minute, twenty-question tour of your inner world: mind's eye, inner voice, other senses and the speed of thought. By Erez Aeon Batat, author of Solve for Human.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -229,7 +229,7 @@ footer a{color:var(--dim)}
 
 <header>
   <div class="wrap bar">
-    <a class="logo" href="index.html"><span class="mark" aria-hidden="true"></span><b>Aeongenics</b></a>
+    <a class="logo" href="index.html"><span class="mark" aria-hidden="true"></span><b>Erez Aeon Batat</b></a>
     <nav aria-label="Pages">
       <a href="index.html">Home</a>
       <a href="index.html#book">The Book</a>
@@ -309,7 +309,7 @@ footer a{color:var(--dim)}
             <label><input type="radio" name="care" value="mostly">Mostly carefully</label>
             <label><input type="radio" name="care" value="clicked">I clicked through to see the result</label>
           </fieldset>
-          <label class="consent"><input type="checkbox" id="f-consent"><span>I understand that my answers will be used anonymously in Aeongenics research.</span></label>
+          <label class="consent"><input type="checkbox" id="f-consent"><span>I understand that my answers will be used anonymously in Erez Aeon Batat's research.</span></label>
         </div>
         <div class="qnav">
           <button class="btn ghost" id="about-back" type="button">← Back</button>
@@ -437,7 +437,7 @@ footer a{color:var(--dim)}
   </div>
 </main>
 
-<footer><div class="wrap"><a href="https://aeongenics.com/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Aeongenics</a> · consciousness research and AI consulting · Erez Aeon Batat</div></footer>
+<footer><div class="wrap"><a href="https://batat.com/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Erez Aeon Batat</a> · consciousness research and AI consulting</div></footer>
 
 <script>
 (function(){
@@ -890,7 +890,7 @@ footer a{color:var(--dim)}
     var g=c.getContext("2d");
     var bg=g.createLinearGradient(0,0,1080,1350); bg.addColorStop(0,"#0b1020"); bg.addColorStop(1,"#05070d"); g.fillStyle=bg; g.fillRect(0,0,1080,1350);
     var glow=g.createRadialGradient(860,220,10,860,220,520); glow.addColorStop(0,t.color+"55"); glow.addColorStop(1,"transparent"); g.fillStyle=glow; g.fillRect(0,0,1080,1350);
-    g.fillStyle="#7cc4ff"; g.font="500 30px 'IBM Plex Mono', monospace"; g.fillText("MAP YOUR MIND · AEONGENICS",90,150);
+    g.fillStyle="#7cc4ff"; g.font="500 30px 'IBM Plex Mono', monospace"; g.fillText("MAP YOUR MIND · BATAT.COM",90,150);
     g.fillStyle="#eef2ff"; g.font="500 64px Unbounded, 'Arial Black', sans-serif"; g.fillText("I am",90,300);
     g.fillStyle=t.color; g.font="500 88px Unbounded, 'Arial Black', sans-serif"; g.fillText(t.name.replace("The ",""),90,410);
     g.fillStyle="#9aa6c4"; g.font="36px 'Instrument Sans', sans-serif"; wrap(g,t.tag,90,500,900,48);
@@ -898,7 +898,7 @@ footer a{color:var(--dim)}
     ORDER.forEach(function(k){var v=Math.round(last.p[k]*100);
       g.fillStyle="#9aa6c4"; g.font="28px 'IBM Plex Mono', monospace"; g.fillText(TYPES[k].name.toUpperCase()+"  "+v+"%",90,y);
       g.fillStyle="rgba(255,255,255,.08)"; g.fillRect(90,y+16,900,14); g.fillStyle=TYPES[k].color; g.fillRect(90,y+16,9*v,14); y+=110;});
-    g.fillStyle="#eef2ff"; g.font="500 34px 'Instrument Sans', sans-serif"; g.fillText("Map yours: aeongenics.com/map-your-mind",90,1260);
+    g.fillStyle="#eef2ff"; g.font="500 34px 'Instrument Sans', sans-serif"; g.fillText("Map yours: batat.com/map-your-mind",90,1260);
     c.toBlob(function(b){
       var f=new File([b],"my-mind-map.png",{type:"image/png"});
       if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:"My mind map"}).catch(function(){});return}
